@@ -1,0 +1,1 @@
+Esta é a página da aplicação desenvolvida para a disciplina de Análise e Projeto de Sistemas do curso de Bacharelado em Ciência da Computação da Universidade Federal Rural de Pernambuco - Unidade Acadêmica de Garanhuns.
