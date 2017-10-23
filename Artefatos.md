@@ -3,5 +3,6 @@ Artefatos produzidos na disciplina de Análise e Projeto de Sistemas, UFRPE-UAG.
   * Histórias de Usuário
   * [Diagrama de Casos de Uso](https://drive.google.com/open?id=0B2FMzybPhQ9CaE5UcFpwSlQtZ1U)
   * Modelo ER
+  * [Script BD](https://drive.google.com/file/d/0B86XPNi_MxE8NlFBM1B5NE5qMDA/view?usp=sharing)
 * [Gantt Chart](https://app.teamweek.com/#timeline/grid/270765/223594)
 
